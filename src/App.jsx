@@ -194,11 +194,20 @@ function App() {
                 </div>
               </div>
             </div>
-            <div className="location-map">
-              <iframe 
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d255175.81387855912!2d116.9071204!3d-0.5016553!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2df6c9a9c4960a65%3A0x3030bfbcaf770b0!2sSamarinda%2C%20Kota%20Samarinda%2C%20Kalimantan%20Timur!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid"
-                loading="lazy" referrerPolicy="no-referrer-when-downgrade" title="Bi Progressive Bistro Location">
-              </iframe>
+            <div className="location-map" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', minHeight: '400px', background: 'linear-gradient(135deg, #1a1a2e, #16213e)', borderRadius: '8px' }}>
+              <div style={{ textAlign: 'center', padding: '32px' }}>
+                <div style={{ fontSize: '3rem', marginBottom: '16px' }}>📍</div>
+                <h3 style={{ fontFamily: 'Cormorant Garamond, serif', fontSize: '1.3rem', color: '#e8c547', marginBottom: '8px', fontStyle: 'italic' }}>Samarinda, Kalimantan Timur</h3>
+                <p style={{ color: 'rgba(255,255,255,0.6)', marginBottom: '20px', fontSize: '0.95rem' }}>Bi Progressive Bistro</p>
+                <a 
+                  href="https://www.google.com/maps/search/Bi+Progressive+Bistro+Samarinda" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  style={{ background: '#e8c547', color: '#0f0f1a', padding: '12px 24px', borderRadius: '3px', textDecoration: 'none', fontWeight: 700, fontSize: '0.9rem' }}
+                >
+                  Buka di Google Maps →
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -242,7 +251,7 @@ function App() {
             </div>
           </div>
           <div className="footer-bottom">
-            <p>© 2024 Bi Progressive Bistro Samarinda. All rights reserved.</p>
+            <p>© 2026 Bi Progressive Bistro Samarinda. All rights reserved.</p>
           </div>
         </div>
       </footer>
